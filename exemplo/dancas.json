@@ -1,0 +1,60 @@
+{
+  "dances": [
+    {
+      "name": "Samba",
+      "origin": "Brazil",
+      "family": "latin",
+      "bpm": 100,
+      "since": 1917
+    },
+    {
+      "name": "Salsa",
+      "origin": "Cuba",
+      "family": "latin",
+      "bpm": 180,
+      "since": 1960
+    },
+    {
+      "name": "Tango",
+      "origin": "Argentina",
+      "family": "ballroom",
+      "bpm": 120,
+      "since": 1880
+    },
+    {
+      "name": "Waltz",
+      "origin": "Austria",
+      "family": "ballroom",
+      "bpm": 180,
+      "since": 1780
+    },
+    {
+      "name": "Flamenco",
+      "origin": "Spain",
+      "family": "folk",
+      "bpm": 120,
+      "since": 1770
+    },
+    {
+      "name": "Ballet",
+      "origin": "France",
+      "family": "classical",
+      "bpm": 90,
+      "since": 1661
+    },
+    {
+      "name": "Hip-hop",
+      "origin": "USA",
+      "family": "street",
+      "bpm": 95,
+      "since": 1973
+    },
+    {
+      "name": "Breakdance",
+      "origin": "USA",
+      "family": "street",
+      "bpm": 115,
+      "since": 1970
+    }
+  ]
+}
