@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 522" role="img" aria-label="Connections per dance">
+<rect width="760" height="522" fill="#04201d"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">ARA 1353 · connections per dance</text>
+<text x="36" y="96" font-family="sans-serif" font-size="17" fill="#c8fff4">Breakdance</text>
+<rect x="270" y="76" width="400" height="26" rx="13" fill="#2dd4bf"/>
+<text x="684" y="96" font-family="sans-serif" font-size="17" font-weight="700" fill="#38bdf8">3</text>
+<text x="36" y="150" font-family="sans-serif" font-size="17" fill="#c8fff4">Hip-hop</text>
+<rect x="270" y="130" width="400" height="26" rx="13" fill="#2dd4bf"/>
+<text x="684" y="150" font-family="sans-serif" font-size="17" font-weight="700" fill="#38bdf8">3</text>
+<text x="36" y="204" font-family="sans-serif" font-size="17" fill="#c8fff4">Samba</text>
+<rect x="270" y="184" width="400" height="26" rx="13" fill="#2dd4bf"/>
+<text x="684" y="204" font-family="sans-serif" font-size="17" font-weight="700" fill="#38bdf8">3</text>
+<text x="36" y="258" font-family="sans-serif" font-size="17" fill="#c8fff4">Tango</text>
+<rect x="270" y="238" width="400" height="26" rx="13" fill="#2dd4bf"/>
+<text x="684" y="258" font-family="sans-serif" font-size="17" font-weight="700" fill="#38bdf8">3</text>
+<text x="36" y="312" font-family="sans-serif" font-size="17" fill="#c8fff4">Ballet</text>
+<rect x="270" y="292" width="267" height="26" rx="13" fill="#2dd4bf"/>
+<text x="551" y="312" font-family="sans-serif" font-size="17" font-weight="700" fill="#38bdf8">2</text>
+<text x="36" y="366" font-family="sans-serif" font-size="17" fill="#c8fff4">Flamenco</text>
+<rect x="270" y="346" width="267" height="26" rx="13" fill="#2dd4bf"/>
+<text x="551" y="366" font-family="sans-serif" font-size="17" font-weight="700" fill="#38bdf8">2</text>
+<text x="36" y="420" font-family="sans-serif" font-size="17" fill="#c8fff4">Salsa</text>
+<rect x="270" y="400" width="267" height="26" rx="13" fill="#2dd4bf"/>
+<text x="551" y="420" font-family="sans-serif" font-size="17" font-weight="700" fill="#38bdf8">2</text>
+<text x="36" y="474" font-family="sans-serif" font-size="17" fill="#c8fff4">Waltz</text>
+<rect x="270" y="454" width="267" height="26" rx="13" fill="#2dd4bf"/>
+<text x="551" y="474" font-family="sans-serif" font-size="17" font-weight="700" fill="#38bdf8">2</text>
+</svg>
